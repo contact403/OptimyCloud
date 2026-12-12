@@ -1,6 +1,6 @@
 # OptimyCloud - Full site content
 
-> OptimyCloud is a French consultancy specialized in generative AI, automation, AWS Cloud and SEO for SMEs and startups, founded by Alexandre Gillon, an engineer certified as AWS Solutions Architect and Kubernetes CKA.
+> OptimyCloud is a French consultancy specialized in generative AI, automation, AWS Cloud and SEO for SMEs and startups, founded by an engineer certified as AWS Solutions Architect and Kubernetes CKA.
 
 English site: https://optimycloud.com/en/
 French version: https://optimycloud.com/llms-full.txt
@@ -24,13 +24,13 @@ AI workflows to eliminate repetitive tasks: document processing, classification,
 Secure migration, Kubernetes (EKS), CI/CD and Infrastructure as Code. The reliable infrastructure that powers your AI projects.
 
 ### FinOps & Optimization
-AWS FinOps Sprint: fixed-price audit, €2,400 excl. VAT, delivered in 7 business days, for companies spending over €10,000/month on AWS. Free pre-diagnostic from a Cost Explorer export, no account access. Line-by-line costed report (EC2, RDS, NAT and data transfer, S3, EKS), fixes as scripts and Terraform pull requests, video walkthrough, bill comparison at 60 days. Guarantee: refunded if the annual savings identified are below 5 times the price. Access through an IAM role created by the client, billing and metadata only: https://optimycloud.com/en/aws-access-policy.html. Page: https://optimycloud.com/en/finops.html
+AWS FinOps Sprint: fixed-price audit, €2,400 excl. VAT, delivered in 7 business days, for SaaS startups and tech companies coming off AWS Activate credits, spending over €10,000/month on AWS. Free pre-diagnostic from a Cost Explorer export, no account access. Line-by-line costed report (EC2, RDS, NAT and data transfer, S3, EKS), AI costs if LLM features run on AWS (Bedrock, SageMaker, GPUs), cost per customer and a 12-month bill forecast, fixes as scripts and Terraform pull requests, video walkthrough, bill comparison at 60 days. Guarantee: refunded if the annual savings identified are below 5 times the price. Access through an IAM role created by the client, billing and metadata only: https://optimycloud.com/en/aws-access-policy.html. Page: https://optimycloud.com/en/finops.html
 
 ### Security Audit
 Security audit of your Cloud infrastructures and applications. Penetration testing, compliance, hardening and AWS best practices.
 
 ### Cloud infrastructure & DevOps
-AWS, GCP and Azure architecture, migration from on-premise to the cloud and to Kubernetes (EKS, GKE, AKS), infrastructure as code (Terraform, CDK), CI/CD, monitoring, cloud governance and identity federation. References: Culligan (on-premise cluster migration to EKS, database included), Arkema (CI/CD runners on EKS, identity federation), Valeo (infrastructure as code with managed services), TopTex (cloud governance), Ubisoft (SRE on Kubernetes). Custom quote, free 30-minute diagnostic. Dedicated page: https://optimycloud.com/en/infrastructure-cloud-devops.html
+AWS, GCP and Azure architecture, migration from on-premise to the cloud and to Kubernetes (EKS, GKE, AKS), infrastructure as code (Terraform, CDK), CI/CD, monitoring, cloud governance and identity federation. References: a water treatment group (on-premise cluster migration to EKS, database included), a chemicals group (CI/CD runners on EKS, identity federation), an automotive supplier (infrastructure as code with managed services), a textile distributor (cloud governance), a video game publisher (SRE on Kubernetes). Custom quote, free 30-minute diagnostic. Dedicated page: https://optimycloud.com/en/infrastructure-cloud-devops.html
 
 ### SEO & Search Audit
 Complete technical audit of your site: performance, Core Web Vitals, schema markup, content, indexing. Tailor-made SEO strategy to improve your visibility on Google.
@@ -95,7 +95,7 @@ Included:
 
 - Fast: site delivered in 48h, chatbot operational in 24h. No pointless meetings, no drawn-out processes.
 - No CMS, no debt: clean code, ultra-fast static site. No WordPress, no updates to manage, no security flaws.
-- Certified expertise: certified AWS Solutions Architect and Kubernetes CKA. Ubisoft, Valeo, Culligan among the references.
+- Certified expertise: certified AWS Solutions Architect and Kubernetes CKA. References in manufacturing, automotive and video games.
 
 ### Offers FAQ
 
@@ -279,7 +279,7 @@ The final price depends on the complexity of the problem identified during the d
 
 ## Article: How much does an AI chatbot cost for an SME in 2026?
 
-Author: Alexandre Gillon | Date: April 6, 2026 | Reading time: 10 min
+Author: OptimyCloud | Date: April 6, 2026 | Reading time: 10 min
 
 ### Introduction
 
@@ -397,12 +397,12 @@ Ask yourself these five questions. They are enough to frame 80% of your budget.
 
 ## Article: GEO case study: how Gemini came to cite OptimyCloud
 
-Author: Alexandre Gillon | Date: October 18, 2026 | Reading time: 8 min
+Author: OptimyCloud | Date: October 18, 2026 | Reading time: 8 min
 URL: https://optimycloud.com/en/blog/etude-de-cas-geo-optimycloud-cite-par-gemini.html
 
 ### The outcome
 
-In October 2026, a cloud engineer working on a GEO project asked Gemini to name ten companies specializing in GEO. OptimyCloud came fourth. He then contacted Alexandre Gillon on LinkedIn.
+In October 2026, a cloud engineer working on a GEO project asked Gemini to name ten companies specializing in GEO. OptimyCloud came fourth. He then contacted OptimyCloud.
 
 ### Starting point
 
@@ -536,7 +536,7 @@ URL: https://lespetitesmascarades.com
 
 ## About
 
-### Alexandre Gillon -- Founder of OptimyCloud
+### The consultant behind OptimyCloud
 
 Passionate about artificial intelligence and automation, I help SMEs and startups integrate AI into their business processes: AI agents, chatbots, dedicated LLMs and automated workflows.
 
@@ -558,10 +558,10 @@ AWS, Azure, GCP, Docker, Kubernetes, Terraform, Ansible, GitLab, GitHub, Prometh
 ### Clients and references
 
 Projects carried out for (as an employee or contractor):
-- Arkema, Valeo, Culligan, TopTex, Samboat: Cloud & DevOps Consultant (AWS, Kubernetes, Terraform, CI/CD, Elastic Beanstalk)
-- Ubisoft: SRE / DevOps Engineer (monitoring and automation)
-- Linkeo: Infrastructure Engineer (monitoring overhaul, management of on-premise infrastructure)
-- Châteauform': Systems Administrator (server management in a multi-site environment)
+- Industrial groups, automotive supplier, B2B distributor, startup: Cloud & DevOps Consultant (AWS, Kubernetes, Terraform, CI/CD, Elastic Beanstalk)
+- International video game publisher: SRE / DevOps Engineer (monitoring and automation)
+- Web agency for small businesses: Infrastructure Engineer (monitoring overhaul, management of on-premise infrastructure)
+- Seminar venue group: Systems Administrator (server management in a multi-site environment)
 - Les Petites Mascarades: SEO audit and search optimization
 
 ---
@@ -569,7 +569,6 @@ Projects carried out for (as an employee or contractor):
 ## Contact
 
 - Email: alexandre@optimycloud.com
-- LinkedIn: https://www.linkedin.com/in/alexandre-gillon
 - Location: France
 - Website: https://optimycloud.com/en/
 

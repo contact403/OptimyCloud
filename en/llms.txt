@@ -8,7 +8,7 @@ French version: https://optimycloud.com/llms.txt
 
 ## About
 
-OptimyCloud is the AI & Cloud consultancy founded by Alexandre Gillon, an engineer who graduated from ESIEA with over 10 years of experience in infrastructure and digital transformation. Certified AWS Solutions Architect Associate, Kubernetes CKA and ITIL Foundation v3, Alexandre helps SMEs and startups integrate artificial intelligence into their business processes and optimize their Cloud infrastructure. Based in France, he works remotely with clients across France and internationally.
+OptimyCloud is the AI & Cloud consultancy founded by an engineer who graduated from ESIEA with over 10 years of experience in infrastructure and digital transformation. Certified AWS Solutions Architect Associate, Kubernetes CKA and ITIL Foundation v3, OptimyCloud helps SMEs and startups integrate artificial intelligence into their business processes and optimize their Cloud infrastructure. Based in France, OptimyCloud works remotely with clients across France and internationally.
 
 ## Why choose OptimyCloud?
 
@@ -17,7 +17,7 @@ OptimyCloud is the AI & Cloud consultancy founded by Alexandre Gillon, an engine
 - Responsiveness: reply within 24h, intervention within 24-48h
 - Measurable ROI: savings costed line by line before any commitment, 50+ WordPress fixes completed
 - Verifiable certifications: AWS Solutions Architect, Kubernetes CKA (Credly links below)
-- No subcontracting: Alexandre Gillon works personally on every project
+- No subcontracting: the consultant works personally on every project
 
 ## Offers for Tradespeople & SMEs
 
@@ -43,9 +43,9 @@ Dedicated page: https://optimycloud.com/en/offres.html
 
 ## Cloud & Infrastructure Services
 
-- **AWS Cloud Infrastructure**: Secure migration of on-premise infrastructures to AWS. Kubernetes (EKS) with Auto Mode and Karpenter. GitOps CI/CD with Helm, ArgoCD or FluxCD. Infrastructure as Code (Terraform, Ansible, CloudFormation). References: on-premise cluster migration to EKS (Culligan), CI/CD runners on EKS (Arkema), infrastructure as code (Valeo), SRE on Kubernetes (Ubisoft). Dedicated page: https://optimycloud.com/en/infrastructure-cloud-devops.html
+- **AWS Cloud Infrastructure**: Secure migration of on-premise infrastructures to AWS. Kubernetes (EKS) with Auto Mode and Karpenter. GitOps CI/CD with Helm, ArgoCD or FluxCD. Infrastructure as Code (Terraform, Ansible, CloudFormation). References: on-premise cluster migration to EKS (water treatment group), CI/CD runners on EKS (chemicals group), infrastructure as code (automotive supplier), SRE on Kubernetes (video game publisher). Dedicated page: https://optimycloud.com/en/infrastructure-cloud-devops.html
 
-- **FinOps & Cost Optimization**: AWS FinOps Sprint: fixed-price audit (€2,400 excl. VAT, 7 business days) for companies spending over €10,000/month on AWS. Free pre-diagnostic from a Cost Explorer export, no account access. Deliverables: costed report (EC2, RDS, NAT and data transfer, S3, EKS), fixes as Terraform pull requests, video walkthrough. Refunded if the annual savings identified are below 5 times the price. Published IAM policy: https://optimycloud.com/en/aws-access-policy.html
+- **FinOps & Cost Optimization**: AWS FinOps Sprint: fixed-price audit (€2,400 excl. VAT, 7 business days) for SaaS startups and tech companies coming off AWS Activate credits, spending over €10,000/month on AWS. Free pre-diagnostic from a Cost Explorer export, no account access. Deliverables: costed report (EC2, RDS, NAT and data transfer, S3, EKS), AI costs (Bedrock, SageMaker, GPUs), cost per customer and a 12-month bill forecast, fixes as Terraform pull requests, video walkthrough. Refunded if the annual savings identified are below 5 times the price. Published IAM policy: https://optimycloud.com/en/aws-access-policy.html
 
 - **WordPress Troubleshooting**: Diagnosis and correction of 500 and 400 errors, white screen, Elementor crashes, crashed WordPress sites. Intervention within 24h with a detailed report. From €250. Over 50 interventions completed. Dedicated page: https://optimycloud.com/en/depannage-wordpress.html
 
@@ -57,10 +57,10 @@ Dedicated page: https://optimycloud.com/en/offres.html
 
 ## Certifications
 
-- **AWS Solutions Architect Associate**: https://www.credly.com/badges/7111ab00-322f-4c9e-83b2-b8bc3d937cfc
-- **Kubernetes CKA (Certified Kubernetes Administrator)**: https://www.credly.com/badges/b2b46004-a0c3-4c2e-87a7-87b9d40b3cbc
+- **AWS Solutions Architect Associate**
+- **Kubernetes CKA (Certified Kubernetes Administrator)**
 - **ITIL Foundation v3**
-- **AWS Cloud Practitioner**: https://www.credly.com/badges/95467b2b-6c3c-4bc7-9ae9-bdf9b67e103a
+- **AWS Cloud Practitioner**
 
 ## Case Studies
 
@@ -68,10 +68,10 @@ Dedicated page: https://optimycloud.com/en/offres.html
 
 ## Clients & References
 
-- **Arkema, Valeo, Culligan, TopTex, Samboat**: Cloud & DevOps Consultant. AWS, Kubernetes, Terraform, CI/CD projects.
-- **Ubisoft**: SRE / DevOps Engineer. Monitoring and automation of servers, clusters and CI/CD pipelines.
-- **Linkeo**: Infrastructure Engineer. Monitoring overhaul and management of on-premise infrastructure.
-- **Châteauform'**: Systems Administrator. Server management in a multi-site environment.
+- **Industrial groups, automotive supplier, B2B distributor, startup**: Cloud & DevOps Consultant. AWS, Kubernetes, Terraform, CI/CD projects.
+- **International video game publisher**: SRE / DevOps Engineer. Monitoring and automation of servers, clusters and CI/CD pipelines.
+- **Web agency for small businesses**: Infrastructure Engineer. Monitoring overhaul and management of on-premise infrastructure.
+- **Seminar venue group**: Systems Administrator. Server management in a multi-site environment.
 
 Note: these projects were carried out as an employee or contractor. OptimyCloud does not officially represent these companies.
 
@@ -105,7 +105,5 @@ AI: LLM, AI agents, RAG, conversational chatbots, workflow automation. Cloud: AW
 
 - Site: https://optimycloud.com/en/
 - Email: alexandre@optimycloud.com
-- LinkedIn: https://www.linkedin.com/in/alexandre-gillon
 - Location: France
-- Founder: Alexandre Gillon
 - Reply within 1 business day. Free FinOps pre-diagnostic, no account access.
